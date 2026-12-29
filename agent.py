@@ -129,7 +129,7 @@ Execute this workflow systematically:
 
 def get_catalog_df(topic: str = None) -> pd.DataFrame:
     init_db()
-    con = duckdb.connect(DB_PATH, read_only=True)
+    con = duckdb.connect(DB_PATH)
     if topic:
         df = con.execute(
             "SELECT resource_type, title, source_channel, url, summary, discovered_at FROM consolidated_resources WHERE topic = ? ORDER BY resource_type, discovered_at DESC",

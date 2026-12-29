@@ -2,7 +2,7 @@
 
 An autonomous, tool-calling **AI Research & Data Consolidation Agent** that plans multi-angle web and video queries, discovers relevant PDFs, articles, and YouTube sessions, filters out noise via LLM reasoning, and stores a deduplicated catalog in **DuckDB**.
 
-🔗 **Live Interactive App:** [Launch Streamlit Demo](YOUR_STREAMLIT_APP_URL_HERE) *(Note: Allow ~30s cold start if the free cloud instance is waking up)*
+🔗 **Live Interactive App:** [Launch Streamlit Demo](https://we-the-leaders-annamalai-ips.streamlit.app/) *(Note: Allow ~30s cold start if the free cloud instance is waking up)*
 
 ---
 
